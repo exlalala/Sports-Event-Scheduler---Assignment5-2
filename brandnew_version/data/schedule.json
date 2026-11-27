@@ -1,0 +1,18 @@
+﻿{
+  "eventCount": 9,
+  "athleteCount": 7,
+  "conflictEdges": 13,
+  "rounds": 3,
+  "order": "degree",
+  "events": [
+    {"id": 0, "name": "100米", "round": 3},
+    {"id": 1, "name": "跳远", "round": 1},
+    {"id": 2, "name": "铅球", "round": 3},
+    {"id": 3, "name": "跳高", "round": 1},
+    {"id": 4, "name": "400米", "round": 2},
+    {"id": 5, "name": "标枪", "round": 2},
+    {"id": 6, "name": "三级跳远", "round": 1},
+    {"id": 7, "name": "110米栏", "round": 2},
+    {"id": 8, "name": "1500米", "round": 3}
+  ]
+}
